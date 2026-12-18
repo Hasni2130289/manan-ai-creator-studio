@@ -55,9 +55,9 @@ export default function Layout({ onSearch }: { onSearch?: (q: string) => void })
       <div className="layout">
         <aside className={`sidebar${menuOpen ? ' open' : ''}`}>
           <Link className="brand" to="/" onClick={() => setMenuOpen(false)}>
-            <img className="brand-logo" src="/logo.jpg" alt="Manan Automation logo" />
+            <img className="brand-logo" src="/red-boy.png" alt="Manan Automation red boy logo" />
             <span>
-              <span className="brand-name">Manan AI Creator Studio</span>
+              <span className="brand-name">Manan <b>AI Creator</b> Studio</span>
               <br />
               <span className="brand-sub">by Manan Automation</span>
             </span>
@@ -145,6 +145,10 @@ export default function Layout({ onSearch }: { onSearch?: (q: string) => void })
                 <a href={LINKS.youtube} target="_blank" rel="noreferrer">YouTube</a>
                 <a href={LINKS.smm} target="_blank" rel="noreferrer">manansmm.com</a>
                 <a href={LINKS.store} target="_blank" rel="noreferrer">Online Store</a>
+                <a href="https://mananskills.manansmm.com" target="_blank" rel="noreferrer">Manan Skills</a>
+                <a href="https://ebooks.manansmm.com" target="_blank" rel="noreferrer">Ebooks</a>
+                <a href="https://kindredbless.site" target="_blank" rel="noreferrer">Kindred Bless</a>
+                <a href="https://manan-random-video-cutter-production.up.railway.app" target="_blank" rel="noreferrer">Random Video Cutter</a>
               </div>
               <p>
                 Manan AI Creator Studio by Manan Automation — All Your Creator Tools in One Place.

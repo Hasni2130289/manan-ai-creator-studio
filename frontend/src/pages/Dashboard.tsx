@@ -57,13 +57,20 @@ export default function Dashboard({ searchQuery }: { searchQuery: string }) {
 
   return (
     <div>
-      <section className="hero">
-        <h1>Create More.<br /><span className="grad">Grow Faster.</span></h1>
-        <p>AI-powered tools for research, thumbnails, scripts, videos and social media — all in one place, by Manan Automation.</p>
-        <div className="hero-actions">
-          <Link className="btn" to="/tools/research">Start Researching →</Link>
-          <Link className="btn btn-ghost" to="/tools/thumbnails">Make a Thumbnail</Link>
-          <a className="btn btn-green" href={LINKS.whatsapp} target="_blank" rel="noreferrer">💬 WhatsApp Support</a>
+      <section className="hero-premium">
+        <div className="hero-split">
+          <div className="hero-boy"><img src="/red-boy.png" alt="Manan Automation red boy mascot facing the Manan AI Creator Studio headline" /></div>
+          <div className="hero-copy">
+            <span className="hero-badge">👑 Manan AI Creator Studio</span>
+            <h1>Create More.<br /><span className="grad">Grow Faster.</span></h1>
+            <p>AI-powered tools for viral research, thumbnails, scripts, faceless videos, clipping and social media — all in one premium studio, by Manan Automation.</p>
+            <div className="hero-actions">
+              <Link className="btn" to="/tools/research">Start Researching →</Link>
+              <Link className="btn btn-ghost" to="/tools/thumbnails">Make a Thumbnail</Link>
+              <a className="btn btn-green" href={LINKS.whatsapp} target="_blank" rel="noreferrer">💬 WhatsApp Support</a>
+            </div>
+            <div className="hero-stats"><span><b>6</b> Creator Tools</span><span><b>1</b> Studio</span><span>Research · Thumbnails · Scripts · Video</span></div>
+          </div>
         </div>
         <div className="chips" role="tablist" aria-label="Filter tools by category">
           {CATEGORIES.map(c => (

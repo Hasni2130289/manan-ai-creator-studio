@@ -24,8 +24,15 @@ export function Login() {
 
   return (
     <div className="auth-wrap">
-      <div className="panel">
-        <img className="auth-logo" src="/logo.jpg" alt="Manan Automation logo" />
+      <div className="auth-split">
+        <div className="auth-visual">
+          <span className="hero-badge">👑 Manan Automation</span>
+          <h2>Create More.<br /><span>Grow Faster.</span></h2>
+          <p>Viral research, thumbnails, scripts, faceless videos and clipping — your complete creator studio.</p>
+          <img src="/red-boy.png" alt="Manan Automation red boy mascot facing the login headline" />
+        </div>
+        <div className="auth-form">
+        <img className="auth-logo" src="/red-boy.png" alt="Manan Automation red boy logo" />
         <h1>Welcome back</h1>
         <p className="muted" style={{ lineHeight: 1.6 }}>Log in to Manan AI Creator Studio to sync your projects.</p>
         <form onSubmit={submit} style={{ marginTop: 20 }}>
@@ -41,6 +48,7 @@ export function Login() {
         <p className="small muted" style={{ marginTop: 16, textAlign: 'center' }}>
           No account yet? <Link to="/register" style={{ color: 'var(--accent-1)', fontWeight: 700 }}>Create one</Link>
         </p>
+        </div>
       </div>
     </div>
   );
@@ -68,8 +76,15 @@ export function Register() {
 
   return (
     <div className="auth-wrap">
-      <div className="panel">
-        <img className="auth-logo" src="/logo.jpg" alt="Manan Automation logo" />
+      <div className="auth-split">
+        <div className="auth-visual">
+          <span className="hero-badge">👑 Manan Automation</span>
+          <h2>Your Creator<br /><span>Studio Awaits.</span></h2>
+          <p>One account for research, thumbnails, scripts, faceless videos, clipping and social posts.</p>
+          <img src="/red-boy.png" alt="Manan Automation red boy mascot facing the signup headline" />
+        </div>
+        <div className="auth-form">
+        <img className="auth-logo" src="/red-boy.png" alt="Manan Automation red boy logo" />
         <h1>Create your account</h1>
         <p className="muted" style={{ lineHeight: 1.6 }}>One account for all Manan AI Creator Studio tools.</p>
         <form onSubmit={submit} style={{ marginTop: 20 }}>
@@ -88,6 +103,7 @@ export function Register() {
         <p className="small muted" style={{ marginTop: 16, textAlign: 'center' }}>
           Already have an account? <Link to="/login" style={{ color: 'var(--accent-1)', fontWeight: 700 }}>Log in</Link>
         </p>
+        </div>
       </div>
     </div>
   );

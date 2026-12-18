@@ -271,3 +271,67 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.15; }
   .thumb { width: 96px; height: 54px; }
   .wa-float { right: 16px; bottom: 16px; width: 54px; height: 54px; font-size: 26px; }
 }
+
+/* ===== Premium redesign 18 Dec 2026 — black / yellow / white + red boy ===== */
+:root{
+  --bg:#050505; --bg-soft:#0b0b0d; --card:#111114; --card-2:#191a1f;
+  --border:#26262c; --border-strong:#3a3a42; --text:#ffffff; --muted:#c9c9d1; --muted-2:#8e8e99;
+  --accent-1:#ffd400; --accent-2:#ffb300; --red:#e50914;
+  --gradient:linear-gradient(135deg,#ffe600,#ffb300);
+  --shadow:0 18px 44px rgba(0,0,0,.55);
+}
+body{background:#050505}
+.app-bg{background-image:radial-gradient(900px 420px at 85% -10%,rgba(255,212,0,.16),transparent 60%),radial-gradient(700px 380px at 0% 10%,rgba(229,9,20,.18),transparent 60%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:auto,auto,44px 44px,44px 44px}
+.app-bg::before{display:none}
+.sidebar{background:linear-gradient(180deg,#0d0d10,#070708);border-right:1px solid #2a2a30}
+.brand-logo{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:top center;background:#fff;border:2px solid var(--accent-1);box-shadow:0 8px 24px rgba(255,212,0,.35)}
+.brand-name{font-size:17px}.brand-name b{color:var(--accent-1)}
+.nav-item{border-radius:14px}
+.nav-item:hover{border-color:#3a3a42}
+.nav-item.active{background:linear-gradient(90deg,rgba(255,212,0,.18),rgba(229,9,20,.12));border-color:rgba(255,212,0,.55);color:#fff}
+.topbar{background:rgba(5,5,5,.86);border-bottom:1px solid #26262c}
+.btn{background:var(--gradient);color:#000;box-shadow:0 10px 26px rgba(255,212,0,.32);text-transform:none}
+.btn:hover{box-shadow:0 14px 32px rgba(255,212,0,.45)}
+.btn-ghost{background:#141418;color:#fff}
+.chip.active,.pill.active,.step.on{background:var(--gradient);color:#000}
+.card,.panel{background:linear-gradient(180deg,#131318,#0e0e11);border:1px solid #2b2b33;border-radius:20px}
+.card:hover{border-color:rgba(255,212,0,.6);transform:translateY(-3px)}
+.tool-ico{background:#000;border:1px solid rgba(255,212,0,.45);box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}
+.input,.select,.textarea{background:#08080a;border-color:#34343d;color:#fff}
+.input:focus,.select:focus,.textarea:focus{border-color:var(--accent-1);box-shadow:0 0 0 3px rgba(255,212,0,.2)}
+
+/* Hero: red boy LEFT facing headline */
+.hero-premium{position:relative;overflow:hidden;border:1px solid rgba(255,212,0,.35);border-radius:28px;background:radial-gradient(620px 340px at 18% 20%,rgba(229,9,20,.42),transparent 62%),radial-gradient(560px 320px at 92% 0%,rgba(255,212,0,.22),transparent 60%),linear-gradient(135deg,#160607,#050505 55%,#171300);padding:0;margin-top:6px;box-shadow:var(--shadow)}
+.hero-split{display:grid;grid-template-columns:minmax(240px,380px) 1fr;align-items:end;min-height:430px}
+.hero-boy{align-self:end;line-height:0;padding:18px 0 0 18px}
+.hero-boy img{width:100%;max-width:370px;height:auto;display:block;filter:drop-shadow(0 22px 34px rgba(0,0,0,.6))}
+.hero-copy{padding:42px 42px 38px 10px;align-self:center}
+.hero-badge{display:inline-flex;gap:8px;align-items:center;background:#ffd400;color:#000;font-weight:900;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin-bottom:16px}
+.hero-copy h1{font-size:clamp(38px,5.4vw,64px);font-weight:950;letter-spacing:-.03em;line-height:.98;color:#fff}
+.hero-copy h1 .grad{background:linear-gradient(90deg,#ffe600,#ffb300);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy p{color:#e8e8ee;font-size:17.5px;line-height:1.65;max-width:620px;margin:16px 0 0}
+.hero-stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.hero-stats span{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);color:#fff;border-radius:999px;padding:8px 13px;font-size:13px;font-weight:800}
+.hero-stats b{color:#ffd400}
+.hero-premium .chips{padding:0 28px 26px;margin-top:0}
+
+/* Auth: boy left, form right */
+.auth-wrap{max-width:980px;margin:34px auto}
+.auth-split{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:1px solid rgba(255,212,0,.4);border-radius:28px;background:#0b0b0d;box-shadow:var(--shadow)}
+.auth-visual{position:relative;background:radial-gradient(520px 340px at 30% 15%,rgba(229,9,20,.5),transparent 62%),linear-gradient(160deg,#1a0506,#050505 60%,#1a1500);padding:34px 30px 0;display:flex;flex-direction:column}
+.auth-visual h2{font-size:clamp(30px,3.6vw,44px);font-weight:950;line-height:1.02;color:#fff}
+.auth-visual h2 span{color:#ffd400}
+.auth-visual p{color:#e8e8ee;line-height:1.65;margin:14px 0 8px}
+.auth-visual img{margin-top:auto;width:min(360px,92%);height:auto;display:block;align-self:flex-start;filter:drop-shadow(0 20px 30px rgba(0,0,0,.55))}
+.auth-form{padding:36px 34px;background:linear-gradient(180deg,#131318,#0c0c0f)}
+.auth-form h1{font-size:30px;font-weight:950}
+.auth-logo{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:top center;background:#fff;border:2px solid #ffd400}
+.footer-links a:hover{color:#ffd400}
+@media(max-width:900px){
+  .hero-split{grid-template-columns:1fr;min-height:0}
+  .hero-boy{order:2;padding:6px 18px 0}.hero-boy img{max-width:280px;margin:0 auto}
+  .hero-copy{order:1;padding:32px 24px 8px;text-align:left}
+  .auth-split{grid-template-columns:1fr}
+  .auth-visual{padding:28px 24px 0}.auth-visual img{max-width:250px;margin:10px auto 0}
+  .auth-form{padding:28px 22px}
+}
